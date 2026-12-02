@@ -22,6 +22,7 @@ export const blogPosts: BlogPost[] = [
       },
     },
     publishedAt: "2026-11-21",
+    updatedAt: "2026-12-02",
   },
   {
     slug: "receipt-scan-writes-a-draft",
@@ -64,7 +65,7 @@ export const blogPosts: BlogPost[] = [
       },
     },
     publishedAt: "2026-11-04",
-    updatedAt: "2026-11-09",
+    updatedAt: "2026-12-02",
   },
   {
     slug: "your-api-key-is-private-until-you-ship-it",
